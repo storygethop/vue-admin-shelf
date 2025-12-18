@@ -1,0 +1,47 @@
+@import url("./element-plus.css");
+@import url("./element-plus.scss");
+@import url("./common.scss");
+@import url("./mixins.scss");
+@import url("./transition.scss");
+@import url("./variables.css");
+@import url("./view-transition.scss");
+// 注册多主题根元素上挂载 class="app-container"，以保持页面美观
+.app-container {
+  padding: 20px;
+}
+
+html {
+  height: 100%;
+  // 灰色模式
+  &.grey-mode {
+    filter: grayscale(1);
+  }
+  // 色弱模式
+  &.color-weakness {
+    filter: invert(0.8);
+  }
+}
+
+
+
+#app {
+  height: 100%;
+}
+
+*, 
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a,
+a:focus,
+a:hover {
+  color: inherit;
+  outline: none;
+  text-decoration: none;
+}
+
+div:focus {
+  outline: none;
+}
